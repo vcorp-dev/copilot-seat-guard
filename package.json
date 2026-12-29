@@ -1,0 +1,21 @@
+{
+  "name": "copilot-seat-guard",
+  "version": "1.0.0",
+  "description": "Org-wide inactive GitHub Copilot seat reclaimer with zero repository code access.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "github-app",
+    "github-marketplace",
+    "github-copilot",
+    "finops",
+    "seat-management"
+  ],
+  "license": "MIT"
+}
